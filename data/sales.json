@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:51",
+ "generated_at": "2026-11-29T05:04",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.0,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-11-27"
  },
  "last_run": {
-  "at": "2026-11-28T16:48",
+  "at": "2026-11-29T05:01",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 291
+    "fetched": 292
    },
    "Yahoo Flea": {
     "fetched": 160
    },
    "Mercari": {
-    "fetched": 2008,
-    "new": 1036,
+    "fetched": 2009,
+    "new": 1039,
     "dates_improved": 0,
     "status": "ok"
    }
   },
-  "yahoo_new": 120
+  "yahoo_new": 121
  },
  "titles": [
   {
@@ -84,6 +84,54 @@
   }
  ],
  "sales": [
+  {
+   "id": "p1253458560",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "print not stated",
+   "stamp": null,
+   "title": "初代ファミコン スーパーマリオブラザーズ HVC-SM 中期仕様か？ バーコード印刷箱 FFマークなし ツルツルカセット 箱説付き",
+   "price": 121,
+   "bids": 9,
+   "closed_at": "2026-11-28T21:23",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1253458560",
+   "source": "Yahoo Auction"
+  },
+  {
+   "id": "m93938505104",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "【ゲームボーイ】ポケットモンスター 緑 初期ロット00",
+   "price": 8000,
+   "bids": 0,
+   "closed_at": "2026-11-28T18:52",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m93938505104",
+   "source": "Mercari"
+  },
+  {
+   "id": "m53576451982",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "【刻印00】ポケットモンスター 緑 初代 GB ゲームボーイ",
+   "price": 1800,
+   "bids": 0,
+   "closed_at": "2026-11-28T18:44",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m53576451982",
+   "source": "Mercari"
+  },
   {
    "id": "m13803594256",
    "title_key": "pokemon-green",
@@ -178,22 +226,6 @@
    "closed_at": "2026-11-27T17:50",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m86479291179",
-   "source": "Mercari"
-  },
-  {
-   "id": "m53576451982",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "00",
-   "title": "【刻印00】ポケットモンスター 緑 初代 GB ゲームボーイ",
-   "price": 1800,
-   "bids": 0,
-   "closed_at": "2026-11-27T17:12",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m53576451982",
    "source": "Mercari"
   },
   {
