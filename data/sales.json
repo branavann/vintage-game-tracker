@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:04",
+ "generated_at": "2026-11-29T16:29",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.0,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-11-27"
  },
  "last_run": {
-  "at": "2026-11-29T05:01",
+  "at": "2026-11-29T16:27",
   "sources": {
    "Yahoo Auction": {
     "fetched": 292
@@ -16,13 +16,13 @@
     "fetched": 160
    },
    "Mercari": {
-    "fetched": 2009,
+    "fetched": 2010,
     "new": 1039,
     "dates_improved": 0,
     "status": "ok"
    }
   },
-  "yahoo_new": 121
+  "yahoo_new": 120
  },
  "titles": [
   {
@@ -85,6 +85,22 @@
  ],
  "sales": [
   {
+   "id": "m93938505104",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "【ゲームボーイ】ポケットモンスター 緑 初期ロット00",
+   "price": 8000,
+   "bids": 0,
+   "closed_at": "2026-11-29T15:48",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m93938505104",
+   "source": "Mercari"
+  },
+  {
    "id": "p1253458560",
    "title_key": "smb-nobarcode",
    "variant_key": "no-errata",
@@ -99,22 +115,6 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1253458560",
    "source": "Yahoo Auction"
-  },
-  {
-   "id": "m93938505104",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "00",
-   "title": "【ゲームボーイ】ポケットモンスター 緑 初期ロット00",
-   "price": 8000,
-   "bids": 0,
-   "closed_at": "2026-11-28T18:52",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m93938505104",
-   "source": "Mercari"
   },
   {
    "id": "m53576451982",
