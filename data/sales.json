@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:48",
+ "generated_at": "2026-12-06T05:32",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.867,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-04"
  },
  "last_run": {
-  "at": "2026-12-05T16:45",
+  "at": "2026-12-06T05:29",
   "sources": {
    "Yahoo Auction": {
     "fetched": 282
@@ -16,13 +16,13 @@
     "fetched": 159
    },
    "Mercari": {
-    "fetched": 2037,
-    "new": 1052,
+    "fetched": 2044,
+    "new": 1054,
     "dates_improved": 0,
     "status": "ok"
    }
   },
-  "yahoo_new": 120
+  "yahoo_new": 121
  },
  "titles": [
   {
@@ -84,6 +84,70 @@
   }
  ],
  "sales": [
+  {
+   "id": "m32143813113",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "ゲームボーイ ポケモン 赤 初期ロット 00",
+   "price": 16000,
+   "bids": 0,
+   "closed_at": "2026-12-06T04:55",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m32143813113",
+   "source": "Mercari"
+  },
+  {
+   "id": "m64858852176",
+   "title_key": "pokemon-red",
+   "variant_key": "with-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "22",
+   "title": "【ハガキ付完品】初期 ポケモン 赤 ゲームボーイ 刻印22 バーコード大 ハガキ",
+   "price": 500000,
+   "bids": 0,
+   "closed_at": "2026-12-06T04:54",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m64858852176",
+   "source": "Mercari"
+  },
+  {
+   "id": "m50842216751",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "ゲームボーイソフト ポケットモンスター 赤 【刻印00】",
+   "price": 3200,
+   "bids": 0,
+   "closed_at": "2026-12-05T17:28",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m50842216751",
+   "source": "Mercari"
+  },
+  {
+   "id": "m14338513595",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "「ポケットモンスター 緑」初期ロット 00",
+   "price": 2500,
+   "bids": 0,
+   "closed_at": "2026-12-05T16:52",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m14338513595",
+   "source": "Mercari"
+  },
   {
    "id": "m41697840392",
    "title_key": "pokemon-red",
@@ -197,22 +261,6 @@
    "source": "Mercari"
   },
   {
-   "id": "m14338513595",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "00",
-   "title": "「ポケットモンスター 緑」初期ロット 00",
-   "price": 2500,
-   "bids": 0,
-   "closed_at": "2026-12-04T15:23",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m14338513595",
-   "source": "Mercari"
-  },
-  {
    "id": "m24420285148",
    "title_key": "pokemon-green",
    "variant_key": "no-postcard",
@@ -226,22 +274,6 @@
    "closed_at": "2026-12-04T10:10",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m24420285148",
-   "source": "Mercari"
-  },
-  {
-   "id": "m50842216751",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "00",
-   "title": "ゲームボーイソフト ポケットモンスター 赤 【刻印00】",
-   "price": 3200,
-   "bids": 0,
-   "closed_at": "2026-12-04T03:23",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m50842216751",
    "source": "Mercari"
   },
   {
