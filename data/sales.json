@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:33",
+ "generated_at": "2026-12-07T17:12",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.867,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-04"
  },
  "last_run": {
-  "at": "2026-12-07T05:30",
+  "at": "2026-12-07T17:10",
   "sources": {
    "Yahoo Auction": {
     "fetched": 284
@@ -16,13 +16,13 @@
     "fetched": 160
    },
    "Mercari": {
-    "fetched": 1122,
-    "new": 365,
+    "fetched": 1055,
+    "new": 438,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
   },
-  "yahoo_new": 123
+  "yahoo_new": 122
  },
  "titles": [
   {
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "m44464365189",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "00",
+   "title": "s*e様 初期ロット ポケットモンスター 赤 バーコード大 刻印00 ゲームボー",
+   "price": 50000,
+   "bids": 0,
+   "closed_at": "2026-12-07T13:34",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m44464365189",
+   "source": "Mercari"
+  },
+  {
+   "id": "m94914871853",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ 初期版 バーコードなし 説明書 誤表記5000点",
+   "price": 99000,
+   "bids": 0,
+   "closed_at": "2026-12-07T11:59",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m94914871853",
+   "source": "Mercari"
+  },
+  {
    "id": "s1254947298",
    "title_key": "pokemon-red",
    "variant_key": "with-postcard",
@@ -99,22 +131,6 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1254947298",
    "source": "Yahoo Auction"
-  },
-  {
-   "id": "m44464365189",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "00",
-   "title": "s*e様 初期ロット ポケットモンスター 赤 バーコード大 刻印00 ゲームボー",
-   "price": 50000,
-   "bids": 0,
-   "closed_at": "2026-12-06T21:22",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m44464365189",
-   "source": "Mercari"
   },
   {
    "id": "m75499024568",
@@ -291,22 +307,6 @@
    "date_basis": "auction_end",
    "url": "https://paypayfleamarket.yahoo.co.jp/item/z726878646",
    "source": "Yahoo Flea"
-  },
-  {
-   "id": "m94914871853",
-   "title_key": "smb-nobarcode",
-   "variant_key": "no-errata",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": null,
-   "title": "スーパーマリオブラザーズ 初期版 バーコードなし 説明書 誤表記5000点",
-   "price": 99000,
-   "bids": 0,
-   "closed_at": "2026-12-04T21:32",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m94914871853",
-   "source": "Mercari"
   },
   {
    "id": "m24420285148",
