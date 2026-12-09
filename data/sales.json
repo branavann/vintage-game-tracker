@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:28",
+ "generated_at": "2026-12-09T20:24",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.644,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-08"
  },
  "last_run": {
-  "at": "2026-12-09T03:25",
+  "at": "2026-12-09T20:21",
   "sources": {
    "Yahoo Auction": {
     "fetched": 286
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m64858852176",
+   "title_key": "pokemon-red",
+   "variant_key": "with-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "22",
+   "title": "【ハガキ付完品】初期 ポケモン 赤 ゲームボーイ 刻印22 バーコード大 ハガキ",
+   "price": 500000,
+   "bids": 0,
+   "closed_at": "2026-12-09T18:04",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m64858852176",
+   "source": "Mercari"
+  },
   {
    "id": "m94914871853",
    "title_key": "smb-nobarcode",
@@ -178,22 +194,6 @@
    "closed_at": "2026-12-07T20:45",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m90802877789",
-   "source": "Mercari"
-  },
-  {
-   "id": "m64858852176",
-   "title_key": "pokemon-red",
-   "variant_key": "with-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "22",
-   "title": "【ハガキ付完品】初期 ポケモン 赤 ゲームボーイ 刻印22 バーコード大 ハガキ",
-   "price": 500000,
-   "bids": 0,
-   "closed_at": "2026-12-07T18:21",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m64858852176",
    "source": "Mercari"
   },
   {
