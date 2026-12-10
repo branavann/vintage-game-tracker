@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-09T20:24",
+ "generated_at": "2026-12-10T12:03",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.644,
-  "USD": 160.658,
-  "note": "ECB rate 2026-12-08"
+  "CAD": 113.214,
+  "USD": 161.194,
+  "note": "ECB rate 2026-12-09"
  },
  "last_run": {
-  "at": "2026-12-09T20:21",
+  "at": "2026-12-10T12:00",
   "sources": {
    "Yahoo Auction": {
     "fetched": 286
    },
    "Yahoo Flea": {
-    "fetched": 160
+    "fetched": 161
    },
    "Mercari": {
-    "fetched": 2057,
-    "new": 1059,
+    "fetched": 1363,
+    "new": 429,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 123
+  "yahoo_new": 124
  },
  "titles": [
   {
@@ -84,6 +84,38 @@
   }
  ],
  "sales": [
+  {
+   "id": "z742440526",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "FC スーパーマリオブラザーズ 箱バーコードなし 初期エラー ファミコン 任天堂 Nintendo 説明書誤植版 動作確認済み",
+   "price": 29500,
+   "bids": 0,
+   "closed_at": "2026-12-10T02:44",
+   "date_basis": "auction_end",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z742440526",
+   "source": "Yahoo Flea"
+  },
+  {
+   "id": "m44464365189",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "00",
+   "title": "s*e様 初期ロット ポケットモンスター 赤 バーコード大 刻印00 ゲームボー",
+   "price": 50000,
+   "bids": 0,
+   "closed_at": "2026-12-09T22:32",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m44464365189",
+   "source": "Mercari"
+  },
   {
    "id": "m64858852176",
    "title_key": "pokemon-red",
@@ -194,22 +226,6 @@
    "closed_at": "2026-12-07T20:45",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m90802877789",
-   "source": "Mercari"
-  },
-  {
-   "id": "m44464365189",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "00",
-   "title": "s*e様 初期ロット ポケットモンスター 赤 バーコード大 刻印00 ゲームボー",
-   "price": 50000,
-   "bids": 0,
-   "closed_at": "2026-12-07T13:34",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m44464365189",
    "source": "Mercari"
   },
   {
