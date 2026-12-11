@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-11T07:44",
+ "generated_at": "2026-12-12T00:08",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.672,
-  "USD": 161.197,
-  "note": "ECB rate 2026-12-10"
+  "CAD": 112.355,
+  "USD": 161.202,
+  "note": "ECB rate 2026-12-11"
  },
  "last_run": {
-  "at": "2026-12-11T07:42",
+  "at": "2026-12-12T00:06",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 285
+    "fetched": 280
    },
    "Yahoo Flea": {
-    "fetched": 161
+    "fetched": 162
    },
    "Mercari": {
-    "fetched": 2064,
-    "new": 1064,
+    "fetched": 2068,
+    "new": 1068,
     "dates_improved": 0,
     "status": "ok"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 124
  },
  "titles": [
   {
@@ -84,6 +84,70 @@
   }
  ],
  "sales": [
+  {
+   "id": "m82417595891",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "ポケットモンスター 赤 ソフト 初期ロット 刻印22",
+   "price": 2100,
+   "bids": 0,
+   "closed_at": "2026-12-11T18:40",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m82417595891",
+   "source": "Mercari"
+  },
+  {
+   "id": "z740964036",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "任天堂 ゲームボーイ ポケットモンスター 緑 初期ロット00 ソフト ケース付き 1ED",
+   "price": 5000,
+   "bids": 0,
+   "closed_at": "2026-12-11T10:42",
+   "date_basis": "auction_end",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740964036",
+   "source": "Yahoo Flea"
+  },
+  {
+   "id": "m97331779740",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": null,
+   "title": "ポケットモンスター 赤 ゲームボーイ ソフト 初期ロット",
+   "price": 5222,
+   "bids": 0,
+   "closed_at": "2026-12-11T10:20",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m97331779740",
+   "source": "Mercari"
+  },
+  {
+   "id": "m41697764771",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with survey postcard (3× the typical ¥63,300) — check photos for an unlisted survey postcard",
+   "stamp": "00",
+   "title": "【極美品】ポケモン 緑 初期ロット 完品★バーコード大 刻印00 フルセット",
+   "price": 569000,
+   "bids": 0,
+   "closed_at": "2026-12-11T09:39",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m41697764771",
+   "source": "Mercari"
+  },
   {
    "id": "m64781557514",
    "title_key": "pokemon-red",
