@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:37",
+ "generated_at": "2026-12-13T13:28",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.355,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-11"
  },
  "last_run": {
-  "at": "2026-12-12T18:34",
+  "at": "2026-12-13T13:26",
   "sources": {
    "Yahoo Auction": {
     "fetched": 280
@@ -16,13 +16,13 @@
     "fetched": 162
    },
    "Mercari": {
-    "fetched": 2076,
-    "new": 1071,
+    "fetched": 634,
+    "new": 153,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 123
+  "yahoo_new": 127
  },
  "titles": [
   {
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m64781557514",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "ゲームボーイ ポケットモンスター 赤 箱・説明書付き バーコード大",
+   "price": 75000,
+   "bids": 0,
+   "closed_at": "2026-12-12T23:26",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m64781557514",
+   "source": "Mercari"
+  },
   {
    "id": "m97331779740",
    "title_key": "pokemon-red",
@@ -163,22 +179,6 @@
    "date_basis": "auction_end",
    "url": "https://paypayfleamarket.yahoo.co.jp/item/z740964036",
    "source": "Yahoo Flea"
-  },
-  {
-   "id": "m64781557514",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": null,
-   "title": "ゲームボーイ ポケットモンスター 赤 箱・説明書付き バーコード大",
-   "price": 75000,
-   "bids": 0,
-   "closed_at": "2026-12-10T22:38",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m64781557514",
-   "source": "Mercari"
   },
   {
    "id": "m90802877789",
