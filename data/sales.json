@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:28",
+ "generated_at": "2026-12-14T06:38",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.355,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-11"
  },
  "last_run": {
-  "at": "2026-12-13T13:26",
+  "at": "2026-12-14T06:35",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 280
+    "fetched": 282
    },
    "Yahoo Flea": {
     "fetched": 162
    },
    "Mercari": {
-    "fetched": 634,
-    "new": 153,
+    "fetched": 1993,
+    "new": 1074,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
   },
-  "yahoo_new": 127
+  "yahoo_new": 128
  },
  "titles": [
   {
@@ -85,6 +85,54 @@
  ],
  "sales": [
   {
+   "id": "r1255319270",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "初期版 説明書エラー版 スーパーマリオブラザーズ ファミコン FC 箱バーコードなし",
+   "price": 16000,
+   "bids": 42,
+   "closed_at": "2026-12-13T21:54",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1255319270",
+   "source": "Yahoo Auction"
+  },
+  {
+   "id": "s1255580285",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with errata sheet (3× the typical ¥50,000) — check photos for an unlisted errata sheet",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ 箱バーコードなし 説明書花火5000点誤植版 初期エラー 美品 ファミコン",
+   "price": 313000,
+   "bids": 66,
+   "closed_at": "2026-12-13T21:36",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1255580285",
+   "source": "Yahoo Auction"
+  },
+  {
+   "id": "m68184367997",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "ポケットモンスター 赤 【初期ロット22】",
+   "price": 2500,
+   "bids": 0,
+   "closed_at": "2026-12-13T20:54",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m68184367997",
+   "source": "Mercari"
+  },
+  {
    "id": "m64781557514",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -130,22 +178,6 @@
    "closed_at": "2026-12-12T05:02",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m41697764771",
-   "source": "Mercari"
-  },
-  {
-   "id": "m68184367997",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "22",
-   "title": "ポケットモンスター 赤 【初期ロット22】",
-   "price": 2500,
-   "bids": 0,
-   "closed_at": "2026-12-12T00:26",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m68184367997",
    "source": "Mercari"
   },
   {
