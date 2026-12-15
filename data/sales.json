@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T23:07",
+ "generated_at": "2026-12-15T22:58",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.355,
-  "USD": 161.202,
-  "note": "ECB rate 2026-12-11"
+  "CAD": 112.252,
+  "USD": 161.865,
+  "note": "ECB rate 2026-12-14"
  },
  "last_run": {
-  "at": "2026-12-14T23:04",
+  "at": "2026-12-15T22:56",
   "sources": {
    "Yahoo Auction": {
     "fetched": 282
@@ -16,8 +16,8 @@
     "fetched": 162
    },
    "Mercari": {
-    "fetched": 1494,
-    "new": 751,
+    "fetched": 1389,
+    "new": 532,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "m14344912932",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "初期ロット22刻印 美品 ポケットモンスター赤 GB Pokemon Red",
+   "price": 1800,
+   "bids": 0,
+   "closed_at": "2026-12-15T22:29",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m14344912932",
+   "source": "Mercari"
+  },
+  {
+   "id": "m57629517148",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · print not stated",
+   "stamp": null,
+   "title": "【希少・初期ロット】FC ファミコン スーパーマリオブラザーズ",
+   "price": 70000,
+   "bids": 0,
+   "closed_at": "2026-12-15T07:32",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m57629517148",
+   "source": "Mercari"
+  },
+  {
    "id": "m74419979368",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -95,9 +127,25 @@
    "title": "G*O様 GB ポケットモンスター 赤 ゲームボーイ 初期版 刻印Pokemon",
    "price": 1880,
    "bids": 0,
-   "closed_at": "2026-12-14T21:00",
+   "closed_at": "2026-12-15T02:43",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m74419979368",
+   "source": "Mercari"
+  },
+  {
+   "id": "2JZtrYAWvnYhxXJGJdpYcb",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "00",
+   "title": "【HM】ゲームボーイ ポケットモンスター 緑 初期ロット00A 箱付き",
+   "price": 12000,
+   "bids": 0,
+   "closed_at": "2026-12-15T00:31",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/shops/product/2JZtrYAWvnYhxXJGJdpYcb",
    "source": "Mercari"
   },
   {
