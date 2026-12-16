@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-16T17:36",
+ "generated_at": "2026-12-17T06:06",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.279,
-  "USD": 162.043,
-  "note": "ECB rate 2026-12-15"
+  "CAD": 112.165,
+  "USD": 162.014,
+  "note": "ECB rate 2026-12-16"
  },
  "last_run": {
-  "at": "2026-12-16T17:33",
+  "at": "2026-12-17T06:04",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 281
+    "fetched": 266
    },
    "Yahoo Flea": {
-    "fetched": 163
+    "fetched": 155
    },
    "Mercari": {
-    "fetched": 2093,
-    "new": 1082,
+    "fetched": 1387,
+    "new": 692,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 126
+  "yahoo_new": 125
  },
  "titles": [
   {
@@ -85,6 +85,86 @@
  ],
  "sales": [
   {
+   "id": "m81494089507",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "20",
+   "title": "【初期ロット】ポケットモンスター 緑 刻印20 箱説付き",
+   "price": 13000,
+   "bids": 0,
+   "closed_at": "2026-12-16T22:39",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m81494089507",
+   "source": "Mercari"
+  },
+  {
+   "id": "m68184367997",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "ポケットモンスター 赤 【初期ロット22】",
+   "price": 2500,
+   "bids": 0,
+   "closed_at": "2026-12-16T20:42",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m68184367997",
+   "source": "Mercari"
+  },
+  {
+   "id": "m49187208366",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with errata sheet (3× the typical ¥50,000) — check photos for an unlisted errata sheet",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ バーコード無し説明書花火5000点誤植 【動作未確認】",
+   "price": 169000,
+   "bids": 0,
+   "closed_at": "2026-12-16T19:47",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m49187208366",
+   "source": "Mercari"
+  },
+  {
+   "id": "m99838460057",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": null,
+   "title": "初版 ポケットモンスターファイアレッドポケットモンスターリーフグリーンポケモン",
+   "price": 1500,
+   "bids": 0,
+   "closed_at": "2026-12-16T18:52",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m99838460057",
+   "source": "Mercari"
+  },
+  {
+   "id": "m36146797985",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "00",
+   "title": "ポケットモンスター 緑 ゲームボーイソフト 初期ロット バーコード大 刻印00",
+   "price": 87700,
+   "bids": 0,
+   "closed_at": "2026-12-16T18:30",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m36146797985",
+   "source": "Mercari"
+  },
+  {
    "id": "m41697764771",
    "title_key": "pokemon-green",
    "variant_key": "no-postcard",
@@ -130,22 +210,6 @@
    "closed_at": "2026-12-16T09:41",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m14344912932",
-   "source": "Mercari"
-  },
-  {
-   "id": "m99838460057",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": null,
-   "title": "初版 ポケットモンスターファイアレッドポケットモンスターリーフグリーンポケモン",
-   "price": 1500,
-   "bids": 0,
-   "closed_at": "2026-12-16T08:21",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m99838460057",
    "source": "Mercari"
   },
   {
@@ -275,22 +339,6 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1255580285",
    "source": "Yahoo Auction"
-  },
-  {
-   "id": "m68184367997",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "22",
-   "title": "ポケットモンスター 赤 【初期ロット22】",
-   "price": 2500,
-   "bids": 0,
-   "closed_at": "2026-12-13T20:54",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m68184367997",
-   "source": "Mercari"
   },
   {
    "id": "m64781557514",
