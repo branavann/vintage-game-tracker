@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-15T22:58",
+ "generated_at": "2026-12-16T17:36",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.252,
-  "USD": 161.865,
-  "note": "ECB rate 2026-12-14"
+  "CAD": 112.279,
+  "USD": 162.043,
+  "note": "ECB rate 2026-12-15"
  },
  "last_run": {
-  "at": "2026-12-15T22:56",
+  "at": "2026-12-16T17:33",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 282
+    "fetched": 281
    },
    "Yahoo Flea": {
-    "fetched": 162
+    "fetched": 163
    },
    "Mercari": {
-    "fetched": 1389,
-    "new": 532,
+    "fetched": 2093,
+    "new": 1082,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
   "yahoo_new": 126
@@ -85,19 +85,19 @@
  ],
  "sales": [
   {
-   "id": "m14344912932",
-   "title_key": "pokemon-red",
+   "id": "m41697764771",
+   "title_key": "pokemon-green",
    "variant_key": "no-postcard",
-   "condition": "unknown",
+   "condition": "cib",
    "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "22",
-   "title": "初期ロット22刻印 美品 ポケットモンスター赤 GB Pokemon Red",
-   "price": 1800,
+   "review_reason": "priced like a copy with survey postcard (3× the typical ¥63,300) — check photos for an unlisted survey postcard",
+   "stamp": "00",
+   "title": "【極美品】ポケモン 緑 初期ロット 完品★バーコード大 刻印00 フルセット",
+   "price": 569000,
    "bids": 0,
-   "closed_at": "2026-12-15T22:29",
+   "closed_at": "2026-12-16T11:13",
    "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m14344912932",
+   "url": "https://jp.mercari.com/item/m41697764771",
    "source": "Mercari"
   },
   {
@@ -111,10 +111,58 @@
    "title": "【希少・初期ロット】FC ファミコン スーパーマリオブラザーズ",
    "price": 70000,
    "bids": 0,
-   "closed_at": "2026-12-15T07:32",
+   "closed_at": "2026-12-16T10:58",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m57629517148",
    "source": "Mercari"
+  },
+  {
+   "id": "m14344912932",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "初期ロット22刻印 美品 ポケットモンスター赤 GB Pokemon Red",
+   "price": 1800,
+   "bids": 0,
+   "closed_at": "2026-12-16T09:41",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m14344912932",
+   "source": "Mercari"
+  },
+  {
+   "id": "m99838460057",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": null,
+   "title": "初版 ポケットモンスターファイアレッドポケットモンスターリーフグリーンポケモン",
+   "price": 1500,
+   "bids": 0,
+   "closed_at": "2026-12-16T08:21",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m99838460057",
+   "source": "Mercari"
+  },
+  {
+   "id": "z747158308",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "no-barcode box not stated",
+   "stamp": null,
+   "title": "任天堂 ファミコン スーパーマリオブラザーズ 箱・説明書付き HVC-SM 中期 説明書誤植 5000点",
+   "price": 11000,
+   "bids": 0,
+   "closed_at": "2026-12-16T07:06",
+   "date_basis": "auction_end",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z747158308",
+   "source": "Yahoo Flea"
   },
   {
    "id": "m74419979368",
@@ -258,22 +306,6 @@
    "closed_at": "2026-12-12T23:26",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m64781557514",
-   "source": "Mercari"
-  },
-  {
-   "id": "m41697764771",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "priced like a copy with survey postcard (3× the typical ¥63,300) — check photos for an unlisted survey postcard",
-   "stamp": "00",
-   "title": "【極美品】ポケモン 緑 初期ロット 完品★バーコード大 刻印00 フルセット",
-   "price": 569000,
-   "bids": 0,
-   "closed_at": "2026-12-12T05:02",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m41697764771",
    "source": "Mercari"
   },
   {
