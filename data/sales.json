@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T22:06",
+ "generated_at": "2026-12-18T07:07",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.165,
-  "USD": 162.014,
-  "note": "ECB rate 2026-12-16"
+  "CAD": 111.64,
+  "USD": 161.189,
+  "note": "ECB rate 2026-12-17"
  },
  "last_run": {
-  "at": "2026-12-17T22:03",
+  "at": "2026-12-18T07:05",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,10 +16,10 @@
     "fetched": 163
    },
    "Mercari": {
-    "fetched": 2102,
-    "new": 1082,
+    "fetched": 1842,
+    "new": 1056,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
   "yahoo_new": 125
@@ -84,6 +84,38 @@
   }
  ],
  "sales": [
+  {
+   "id": "m75499024568",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "22",
+   "title": "完品初期ロット ポケットモンスター 赤 バーコード大 刻印22 ゲームボーイ",
+   "price": 60000,
+   "bids": 0,
+   "closed_at": "2026-12-18T01:33",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m75499024568",
+   "source": "Mercari"
+  },
+  {
+   "id": "m91096272813",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "00",
+   "title": "【初期版・大バーコード・刻印00】ポケットモンスター 赤 完品 マップ・チラシ付",
+   "price": 15800,
+   "bids": 0,
+   "closed_at": "2026-12-17T23:30",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m91096272813",
+   "source": "Mercari"
+  },
   {
    "id": "m74419979368",
    "title_key": "pokemon-red",
@@ -563,22 +595,6 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1254947298",
    "source": "Yahoo Auction"
-  },
-  {
-   "id": "m75499024568",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "22",
-   "title": "完品初期ロット ポケットモンスター 赤 バーコード大 刻印22 ゲームボーイ",
-   "price": 60000,
-   "bids": 0,
-   "closed_at": "2026-12-06T16:32",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m75499024568",
-   "source": "Mercari"
   },
   {
    "id": "m29477362052",
