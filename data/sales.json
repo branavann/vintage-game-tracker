@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:06",
+ "generated_at": "2026-12-17T14:54",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.165,
@@ -7,19 +7,19 @@
   "note": "ECB rate 2026-12-16"
  },
  "last_run": {
-  "at": "2026-12-17T06:04",
+  "at": "2026-12-17T14:52",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 266
+    "fetched": 281
    },
    "Yahoo Flea": {
-    "fetched": 155
+    "fetched": 163
    },
    "Mercari": {
-    "fetched": 1387,
-    "new": 692,
+    "fetched": 2100,
+    "new": 1082,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
   "yahoo_new": 125
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "m70312860419",
+   "title_key": "pokemon-red",
+   "variant_key": "with-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "22",
+   "title": "【ハガキ付き】 ポケットモンスター 赤 バーコード大 刻印22",
+   "price": 419980,
+   "bids": 0,
+   "closed_at": "2026-12-17T14:14",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m70312860419",
+   "source": "Mercari"
+  },
+  {
+   "id": "m49187208366",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with errata sheet (3× the typical ¥50,000) — check photos for an unlisted errata sheet",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ バーコード無し説明書花火5000点誤植 【動作未確認】",
+   "price": 169000,
+   "bids": 0,
+   "closed_at": "2026-12-17T10:05",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m49187208366",
+   "source": "Mercari"
+  },
+  {
    "id": "m81494089507",
    "title_key": "pokemon-green",
    "variant_key": "no-postcard",
@@ -114,22 +146,6 @@
    "closed_at": "2026-12-16T20:42",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m68184367997",
-   "source": "Mercari"
-  },
-  {
-   "id": "m49187208366",
-   "title_key": "smb-nobarcode",
-   "variant_key": "no-errata",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "priced like a copy with errata sheet (3× the typical ¥50,000) — check photos for an unlisted errata sheet",
-   "stamp": null,
-   "title": "スーパーマリオブラザーズ バーコード無し説明書花火5000点誤植 【動作未確認】",
-   "price": 169000,
-   "bids": 0,
-   "closed_at": "2026-12-16T19:47",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m49187208366",
    "source": "Mercari"
   },
   {
