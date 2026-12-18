@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:48",
+ "generated_at": "2026-12-19T07:01",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 111.64,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-17"
  },
  "last_run": {
-  "at": "2026-12-18T21:45",
+  "at": "2026-12-19T06:59",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,8 +16,8 @@
     "fetched": 163
    },
    "Mercari": {
-    "fetched": 2106,
-    "new": 1080,
+    "fetched": 2109,
+    "new": 1083,
     "dates_improved": 0,
     "status": "ok"
    }
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m81494089507",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "20",
+   "title": "【初期ロット】ポケットモンスター 緑 刻印20 箱説付き",
+   "price": 13000,
+   "bids": 0,
+   "closed_at": "2026-12-19T00:51",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m81494089507",
+   "source": "Mercari"
+  },
   {
    "id": "m14835711248",
    "title_key": "pokemon-green",
@@ -210,22 +226,6 @@
    "closed_at": "2026-12-17T10:05",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m49187208366",
-   "source": "Mercari"
-  },
-  {
-   "id": "m81494089507",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "barcode size not stated",
-   "stamp": "20",
-   "title": "【初期ロット】ポケットモンスター 緑 刻印20 箱説付き",
-   "price": 13000,
-   "bids": 0,
-   "closed_at": "2026-12-16T22:39",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m81494089507",
    "source": "Mercari"
   },
   {
