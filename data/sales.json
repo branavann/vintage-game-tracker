@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19T07:01",
+ "generated_at": "2026-12-19T14:14",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 111.64,
-  "USD": 161.189,
-  "note": "ECB rate 2026-12-17"
+  "CAD": 111.868,
+  "USD": 161.501,
+  "note": "ECB rate 2026-12-18"
  },
  "last_run": {
-  "at": "2026-12-19T06:59",
+  "at": "2026-12-19T14:11",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,10 +16,10 @@
     "fetched": 163
    },
    "Mercari": {
-    "fetched": 2109,
-    "new": 1083,
+    "fetched": 1116,
+    "new": 518,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
   "yahoo_new": 125
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m49187208366",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with errata sheet (3× the typical ¥50,000) — check photos for an unlisted errata sheet",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ バーコード無し説明書花火5000点誤植 【動作未確認】",
+   "price": 169000,
+   "bids": 0,
+   "closed_at": "2026-12-19T14:07",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m49187208366",
+   "source": "Mercari"
+  },
   {
    "id": "m81494089507",
    "title_key": "pokemon-green",
@@ -210,22 +226,6 @@
    "closed_at": "2026-12-17T14:14",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m70312860419",
-   "source": "Mercari"
-  },
-  {
-   "id": "m49187208366",
-   "title_key": "smb-nobarcode",
-   "variant_key": "no-errata",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "priced like a copy with errata sheet (3× the typical ¥50,000) — check photos for an unlisted errata sheet",
-   "stamp": null,
-   "title": "スーパーマリオブラザーズ バーコード無し説明書花火5000点誤植 【動作未確認】",
-   "price": 169000,
-   "bids": 0,
-   "closed_at": "2026-12-17T10:05",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m49187208366",
    "source": "Mercari"
   },
   {
