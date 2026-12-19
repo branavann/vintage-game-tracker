@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:14",
+ "generated_at": "2026-12-19T21:09",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 111.868,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-18"
  },
  "last_run": {
-  "at": "2026-12-19T14:11",
+  "at": "2026-12-19T21:06",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,8 +16,8 @@
     "fetched": 163
    },
    "Mercari": {
-    "fetched": 1116,
-    "new": 518,
+    "fetched": 1889,
+    "new": 1050,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m96467586366",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "22",
+   "title": "【美品】ポケットモンスター 赤 刻印22 箱説付き【初期ロット】",
+   "price": 35000,
+   "bids": 0,
+   "closed_at": "2026-12-19T17:45",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m96467586366",
+   "source": "Mercari"
+  },
   {
    "id": "m49187208366",
    "title_key": "smb-nobarcode",
