@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:24",
+ "generated_at": "2026-12-21T06:39",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 111.868,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-18"
  },
  "last_run": {
-  "at": "2026-12-21T02:22",
+  "at": "2026-12-21T06:37",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,13 +16,13 @@
     "fetched": 164
    },
    "Mercari": {
-    "fetched": 767,
-    "new": 200,
+    "fetched": 1577,
+    "new": 814,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
   },
-  "yahoo_new": 125
+  "yahoo_new": 124
  },
  "titles": [
   {
@@ -99,6 +99,22 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1256087628",
    "source": "Yahoo Auction"
+  },
+  {
+   "id": "m99838460057",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": null,
+   "title": "初版 ポケットモンスターファイアレッドポケットモンスターリーフグリーンポケモン",
+   "price": 1500,
+   "bids": 0,
+   "closed_at": "2026-12-20T21:24",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m99838460057",
+   "source": "Mercari"
   },
   {
    "id": "m1255288279",
@@ -306,22 +322,6 @@
    "closed_at": "2026-12-16T20:42",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m68184367997",
-   "source": "Mercari"
-  },
-  {
-   "id": "m99838460057",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": null,
-   "title": "初版 ポケットモンスターファイアレッドポケットモンスターリーフグリーンポケモン",
-   "price": 1500,
-   "bids": 0,
-   "closed_at": "2026-12-16T18:52",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m99838460057",
    "source": "Mercari"
   },
   {
