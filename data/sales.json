@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:17",
+ "generated_at": "2026-12-21T02:24",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 111.868,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-18"
  },
  "last_run": {
-  "at": "2026-12-20T21:15",
+  "at": "2026-12-21T02:22",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 283
+    "fetched": 281
    },
    "Yahoo Flea": {
     "fetched": 164
    },
    "Mercari": {
-    "fetched": 911,
-    "new": 312,
+    "fetched": 767,
+    "new": 200,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
   },
-  "yahoo_new": 127
+  "yahoo_new": 125
  },
  "titles": [
   {
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "u1256087628",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ 箱バーコードなし 説明書花火5000点誤植版 初期エラー ファミコン HVC-SM",
+   "price": 20055,
+   "bids": 20,
+   "closed_at": "2026-12-20T22:22",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1256087628",
+   "source": "Yahoo Auction"
+  },
   {
    "id": "m1255288279",
    "title_key": "pokemon-green",
