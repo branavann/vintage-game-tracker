@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:19",
+ "generated_at": "2026-12-20T14:02",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 111.868,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-18"
  },
  "last_run": {
-  "at": "2026-12-20T06:17",
+  "at": "2026-12-20T14:00",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,10 +16,10 @@
     "fetched": 163
    },
    "Mercari": {
-    "fetched": 763,
-    "new": 329,
+    "fetched": 2110,
+    "new": 1085,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
   "yahoo_new": 125
@@ -85,6 +85,22 @@
  ],
  "sales": [
   {
+   "id": "m14835711248",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "price under 20% of the typical sale (¥63,300) — check photos",
+   "stamp": "00",
+   "title": "も*ち様 ポケットモンスター 緑 初期箱 バーコード大 刻印00A 箱・説明書・",
+   "price": 9200,
+   "bids": 0,
+   "closed_at": "2026-12-20T11:53",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m14835711248",
+   "source": "Mercari"
+  },
+  {
    "id": "m96467586366",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -130,22 +146,6 @@
    "closed_at": "2026-12-19T00:51",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m81494089507",
-   "source": "Mercari"
-  },
-  {
-   "id": "m14835711248",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "price under 20% of the typical sale (¥63,300) — check photos",
-   "stamp": "00",
-   "title": "も*ち様 ポケットモンスター 緑 初期箱 バーコード大 刻印00A 箱・説明書・",
-   "price": 9200,
-   "bids": 0,
-   "closed_at": "2026-12-18T17:24",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m14835711248",
    "source": "Mercari"
   },
   {
