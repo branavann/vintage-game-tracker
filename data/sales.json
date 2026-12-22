@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T00:22",
+ "generated_at": "2026-12-22T09:37",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 111.868,
-  "USD": 161.501,
-  "note": "ECB rate 2026-12-18"
+  "CAD": 112.144,
+  "USD": 161.624,
+  "note": "ECB rate 2026-12-21"
  },
  "last_run": {
-  "at": "2026-12-22T00:20",
+  "at": "2026-12-22T09:35",
   "sources": {
    "Yahoo Auction": {
     "fetched": 281
@@ -16,8 +16,8 @@
     "fetched": 160
    },
    "Mercari": {
-    "fetched": 1104,
-    "new": 515,
+    "fetched": 1036,
+    "new": 358,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
