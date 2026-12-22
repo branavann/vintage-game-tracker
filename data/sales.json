@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:37",
+ "generated_at": "2026-12-22T23:02",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.144,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-21"
  },
  "last_run": {
-  "at": "2026-12-22T09:35",
+  "at": "2026-12-22T22:59",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 281
+    "fetched": 282
    },
    "Yahoo Flea": {
-    "fetched": 160
+    "fetched": 156
    },
    "Mercari": {
-    "fetched": 1036,
-    "new": 358,
+    "fetched": 2116,
+    "new": 1097,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
-  "yahoo_new": 124
+  "yahoo_new": 125
  },
  "titles": [
   {
@@ -84,6 +84,38 @@
   }
  ],
  "sales": [
+  {
+   "id": "m16732064587",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "22",
+   "title": "ゲームボーイ ポケットモンスター 赤 バーコード大 刻印22 初期ロット",
+   "price": 98000,
+   "bids": 0,
+   "closed_at": "2026-12-22T18:11",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m16732064587",
+   "source": "Mercari"
+  },
+  {
+   "id": "m51200024140",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": null,
+   "title": "r*o様 ポケットモンスター 赤 ゲームボーイ ソフト 初期ロット",
+   "price": 1055,
+   "bids": 0,
+   "closed_at": "2026-12-22T14:32",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m51200024140",
+   "source": "Mercari"
+  },
   {
    "id": "m57463470756",
    "title_key": "pokemon-red",
