@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T23:02",
+ "generated_at": "2026-12-23T08:08",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.144,
-  "USD": 161.624,
-  "note": "ECB rate 2026-12-21"
+  "CAD": 112.635,
+  "USD": 161.684,
+  "note": "ECB rate 2026-12-22"
  },
  "last_run": {
-  "at": "2026-12-22T22:59",
+  "at": "2026-12-23T08:06",
   "sources": {
    "Yahoo Auction": {
     "fetched": 282
@@ -16,10 +16,10 @@
     "fetched": 156
    },
    "Mercari": {
-    "fetched": 2116,
-    "new": 1097,
+    "fetched": 1255,
+    "new": 407,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
   "yahoo_new": 125
@@ -95,7 +95,7 @@
    "title": "ゲームボーイ ポケットモンスター 赤 バーコード大 刻印22 初期ロット",
    "price": 98000,
    "bids": 0,
-   "closed_at": "2026-12-22T18:11",
+   "closed_at": "2026-12-23T00:16",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m16732064587",
    "source": "Mercari"
