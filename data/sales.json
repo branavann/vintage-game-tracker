@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:08",
+ "generated_at": "2026-12-23T15:03",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.635,
@@ -7,19 +7,19 @@
   "note": "ECB rate 2026-12-22"
  },
  "last_run": {
-  "at": "2026-12-23T08:06",
+  "at": "2026-12-23T15:00",
   "sources": {
    "Yahoo Auction": {
     "fetched": 282
    },
    "Yahoo Flea": {
-    "fetched": 156
+    "fetched": 154
    },
    "Mercari": {
-    "fetched": 1255,
-    "new": 407,
+    "fetched": 2118,
+    "new": 1097,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
   "yahoo_new": 125
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m97535285057",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "【希少】ポケットモンスター赤 初期ロット 箱付き 説明書付き",
+   "price": 35000,
+   "bids": 0,
+   "closed_at": "2026-12-23T14:50",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m97535285057",
+   "source": "Mercari"
+  },
   {
    "id": "m16732064587",
    "title_key": "pokemon-red",
