@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:03",
+ "generated_at": "2026-12-23T22:51",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.635,
@@ -7,17 +7,17 @@
   "note": "ECB rate 2026-12-22"
  },
  "last_run": {
-  "at": "2026-12-23T15:00",
+  "at": "2026-12-23T22:49",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 282
+    "fetched": 280
    },
    "Yahoo Flea": {
-    "fetched": 154
+    "fetched": 153
    },
    "Mercari": {
-    "fetched": 2118,
-    "new": 1097,
+    "fetched": 2116,
+    "new": 1096,
     "dates_improved": 0,
     "status": "ok"
    }
@@ -85,6 +85,54 @@
  ],
  "sales": [
   {
+   "id": "v1256771764",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "00",
+   "title": "動作保証品 GB ゲームボーイ ポケットモンスター 緑 初期版 初期ロット00 箱説/マップ付【10",
+   "price": 34650,
+   "bids": 52,
+   "closed_at": "2026-12-23T21:59",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1256771764",
+   "source": "Yahoo Auction"
+  },
+  {
+   "id": "m71522298141",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "【美品】希少 ポケットモンスター緑 初期ロット 箱付き 説明書付き",
+   "price": 70000,
+   "bids": 0,
+   "closed_at": "2026-12-23T20:10",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m71522298141",
+   "source": "Mercari"
+  },
+  {
+   "id": "m57463470756",
+   "title_key": "pokemon-red",
+   "variant_key": "with-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "22",
+   "title": "ハガキ付き完品 初期ロット22 ポケットモンスター 赤 バーコード大",
+   "price": 555555,
+   "bids": 0,
+   "closed_at": "2026-12-23T18:02",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m57463470756",
+   "source": "Mercari"
+  },
+  {
    "id": "m97535285057",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -130,22 +178,6 @@
    "closed_at": "2026-12-22T14:32",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m51200024140",
-   "source": "Mercari"
-  },
-  {
-   "id": "m57463470756",
-   "title_key": "pokemon-red",
-   "variant_key": "with-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "22",
-   "title": "ハガキ付き完品 初期ロット22 ポケットモンスター 赤 バーコード大",
-   "price": 555555,
-   "bids": 0,
-   "closed_at": "2026-12-21T21:21",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m57463470756",
    "source": "Mercari"
   },
   {
