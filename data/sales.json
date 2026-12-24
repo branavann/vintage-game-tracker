@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-24T22:55",
+ "generated_at": "2026-12-25T07:57",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.483,
-  "USD": 161.763,
-  "note": "ECB rate 2026-12-23"
+  "CAD": 112.752,
+  "USD": 161.954,
+  "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-24T22:53",
+  "at": "2026-12-25T07:54",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 276
+    "fetched": 275
    },
    "Yahoo Flea": {
-    "fetched": 155
+    "fetched": 156
    },
    "Mercari": {
     "fetched": 2119,
-    "new": 1098,
+    "new": 1097,
     "dates_improved": 0,
     "status": "ok"
    }
