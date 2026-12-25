@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:57",
+ "generated_at": "2026-12-25T15:01",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.752,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-25T07:54",
+  "at": "2026-12-25T14:59",
   "sources": {
    "Yahoo Auction": {
     "fetched": 275
@@ -17,7 +17,7 @@
    },
    "Mercari": {
     "fetched": 2119,
-    "new": 1097,
+    "new": 1096,
     "dates_improved": 0,
     "status": "ok"
    }
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m71522298141",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "【美品】希少 ポケットモンスター緑 初期ロット 箱付き 説明書付き",
+   "price": 70000,
+   "bids": 0,
+   "closed_at": "2026-12-25T12:26",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m71522298141",
+   "source": "Mercari"
+  },
   {
    "id": "m44441045632",
    "title_key": "pokemon-green",
@@ -194,22 +210,6 @@
    "closed_at": "2026-12-24T11:42",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m51200024140",
-   "source": "Mercari"
-  },
-  {
-   "id": "m71522298141",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "barcode size not stated",
-   "stamp": null,
-   "title": "【美品】希少 ポケットモンスター緑 初期ロット 箱付き 説明書付き",
-   "price": 70000,
-   "bids": 0,
-   "closed_at": "2026-12-23T23:50",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m71522298141",
    "source": "Mercari"
   },
   {
