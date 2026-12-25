@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:01",
+ "generated_at": "2026-12-25T22:48",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.752,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-25T14:59",
+  "at": "2026-12-25T22:45",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 275
+    "fetched": 271
    },
    "Yahoo Flea": {
     "fetched": 156
    },
    "Mercari": {
-    "fetched": 2119,
-    "new": 1096,
+    "fetched": 1905,
+    "new": 999,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 123
  },
  "titles": [
   {
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "h1257025760",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "ファミコンソフト FC スーパーマリオブラザーズダブルセット 初期エラー 任天堂 箱バーコードなし",
+   "price": 49500,
+   "bids": 83,
+   "closed_at": "2026-12-25T22:28",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1257025760",
+   "source": "Yahoo Auction"
+  },
   {
    "id": "m71522298141",
    "title_key": "pokemon-green",
