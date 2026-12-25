@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:48",
+ "generated_at": "2026-12-26T07:57",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.752,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-25T22:45",
+  "at": "2026-12-26T07:54",
   "sources": {
    "Yahoo Auction": {
     "fetched": 271
@@ -16,13 +16,13 @@
     "fetched": 156
    },
    "Mercari": {
-    "fetched": 1905,
-    "new": 999,
+    "fetched": 1608,
+    "new": 734,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
   },
-  "yahoo_new": 123
+  "yahoo_new": 122
  },
  "titles": [
   {
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m69267579615",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "ポケットモンスター 赤 刻印22",
+   "price": 12000,
+   "bids": 0,
+   "closed_at": "2026-12-26T07:49",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m69267579615",
+   "source": "Mercari"
+  },
   {
    "id": "h1257025760",
    "title_key": "smb-nobarcode",
