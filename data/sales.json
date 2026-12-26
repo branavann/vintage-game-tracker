@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:04",
+ "generated_at": "2026-12-27T06:52",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.752,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-26T22:01",
+  "at": "2026-12-27T06:50",
   "sources": {
    "Yahoo Auction": {
     "fetched": 271
    },
    "Yahoo Flea": {
-    "fetched": 156
+    "fetched": 158
    },
    "Mercari": {
-    "fetched": 2126,
-    "new": 1102,
+    "fetched": 1189,
+    "new": 384,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 123
  },
  "titles": [
   {
@@ -84,6 +84,38 @@
   }
  ],
  "sales": [
+  {
+   "id": "z751711398",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "ゲームボーイ ポケットモンスター 赤 箱・説明書・マップ付き 任天堂 バーコード大 保管ケース付き",
+   "price": 29999,
+   "bids": 0,
+   "closed_at": "2026-12-27T05:19",
+   "date_basis": "auction_end",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z751711398",
+   "source": "Yahoo Flea"
+  },
+  {
+   "id": "m57349468118",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "ポケモン赤 初期版 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
+   "price": 12499,
+   "bids": 0,
+   "closed_at": "2026-12-27T03:54",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m57349468118",
+   "source": "Mercari"
+  },
   {
    "id": "m69293927238",
    "title_key": "pokemon-green",
