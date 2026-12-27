@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:47",
+ "generated_at": "2026-12-27T22:19",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.752,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-27T14:45",
+  "at": "2026-12-27T22:16",
   "sources": {
    "Yahoo Auction": {
     "fetched": 271
@@ -16,13 +16,13 @@
     "fetched": 158
    },
    "Mercari": {
-    "fetched": 2126,
+    "fetched": 2128,
     "new": 1102,
     "dates_improved": 0,
     "status": "ok"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 123
  },
  "titles": [
   {
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "o1236834359",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "00",
+   "title": "【刻印00・最初期】ポケットモンスター 赤 完品 タウンマップ 説明書 小冊子 付き GB 初期ロット",
+   "price": 18225,
+   "bids": 1,
+   "closed_at": "2026-12-27T20:37",
+   "date_basis": "auction_end",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1236834359",
+   "source": "Yahoo Auction"
+  },
+  {
+   "id": "m57349468118",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "ポケモン赤 初期版 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
+   "price": 12499,
+   "bids": 0,
+   "closed_at": "2026-12-27T20:18",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m57349468118",
+   "source": "Mercari"
+  },
+  {
    "id": "z751711398",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -99,22 +131,6 @@
    "date_basis": "auction_end",
    "url": "https://paypayfleamarket.yahoo.co.jp/item/z751711398",
    "source": "Yahoo Flea"
-  },
-  {
-   "id": "m57349468118",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "barcode size not stated",
-   "stamp": null,
-   "title": "ポケモン赤 初期版 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
-   "price": 12499,
-   "bids": 0,
-   "closed_at": "2026-12-27T03:54",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m57349468118",
-   "source": "Mercari"
   },
   {
    "id": "m69293927238",
