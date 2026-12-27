@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:52",
+ "generated_at": "2026-12-27T14:47",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.752,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-24"
  },
  "last_run": {
-  "at": "2026-12-27T06:50",
+  "at": "2026-12-27T14:45",
   "sources": {
    "Yahoo Auction": {
     "fetched": 271
@@ -16,13 +16,13 @@
     "fetched": 158
    },
    "Mercari": {
-    "fetched": 1189,
-    "new": 384,
+    "fetched": 2126,
+    "new": 1102,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
-  "yahoo_new": 123
+  "yahoo_new": 122
  },
  "titles": [
   {
