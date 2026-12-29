@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:30",
+ "generated_at": "2026-12-29T16:09",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 113.295,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-28"
  },
  "last_run": {
-  "at": "2026-12-29T07:28",
+  "at": "2026-12-29T16:06",
   "sources": {
    "Yahoo Auction": {
     "fetched": 272
@@ -16,13 +16,13 @@
     "fetched": 156
    },
    "Mercari": {
-    "fetched": 2135,
-    "new": 1106,
+    "fetched": 1635,
+    "new": 753,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 121
  },
  "titles": [
   {
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "m20941013605",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "【刻印00】希少 初期ロット ゲームボーイ ポケットモンスター 緑",
+   "price": 2000,
+   "bids": 0,
+   "closed_at": "2026-12-29T14:19",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m20941013605",
+   "source": "Mercari"
+  },
+  {
+   "id": "m87541730503",
+   "title_key": "pokemon-green",
+   "variant_key": "with-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "00",
+   "title": "ま*ん様 【初期ロット・ハガキ付】ポケットモンスター 緑 大バーコード 刻印00",
+   "price": 270100,
+   "bids": 0,
+   "closed_at": "2026-12-29T12:54",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m87541730503",
+   "source": "Mercari"
+  },
+  {
    "id": "m56302477889",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -115,22 +147,6 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1257428402",
    "source": "Yahoo Auction"
-  },
-  {
-   "id": "m87541730503",
-   "title_key": "pokemon-green",
-   "variant_key": "with-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "00",
-   "title": "ま*ん様 【初期ロット・ハガキ付】ポケットモンスター 緑 大バーコード 刻印00",
-   "price": 270100,
-   "bids": 0,
-   "closed_at": "2026-12-28T20:57",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m87541730503",
-   "source": "Mercari"
   },
   {
    "id": "m69293927238",
