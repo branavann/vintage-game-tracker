@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:59",
+ "generated_at": "2026-12-30T15:28",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 113.179,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-29"
  },
  "last_run": {
-  "at": "2026-12-30T04:57",
+  "at": "2026-12-30T15:25",
   "sources": {
    "Yahoo Auction": {
     "fetched": 270
@@ -16,10 +16,10 @@
     "fetched": 156
    },
    "Mercari": {
-    "fetched": 1989,
-    "new": 1095,
+    "fetched": 2139,
+    "new": 1106,
     "dates_improved": 0,
-    "status": "dom-fallback"
+    "status": "ok"
    }
   },
   "yahoo_new": 122
@@ -84,6 +84,22 @@
   }
  ],
  "sales": [
+  {
+   "id": "m57349468118",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "ポケモン赤 初期版 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
+   "price": 12499,
+   "bids": 0,
+   "closed_at": "2026-12-30T06:10",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m57349468118",
+   "source": "Mercari"
+  },
   {
    "id": "m92232170614",
    "title_key": "pokemon-green",
@@ -243,22 +259,6 @@
    "date_basis": "auction_end",
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1236834359",
    "source": "Yahoo Auction"
-  },
-  {
-   "id": "m57349468118",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "barcode size not stated",
-   "stamp": null,
-   "title": "ポケモン赤 初期版 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
-   "price": 12499,
-   "bids": 0,
-   "closed_at": "2026-12-27T20:18",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m57349468118",
-   "source": "Mercari"
   },
   {
    "id": "z751711398",
