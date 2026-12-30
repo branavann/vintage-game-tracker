@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T15:28",
+ "generated_at": "2026-12-31T04:34",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 113.179,
-  "USD": 162.792,
-  "note": "ECB rate 2026-12-29"
+  "CAD": 112.547,
+  "USD": 162.528,
+  "note": "ECB rate 2026-12-30"
  },
  "last_run": {
-  "at": "2026-12-30T15:25",
+  "at": "2026-12-31T04:32",
   "sources": {
    "Yahoo Auction": {
     "fetched": 270
@@ -16,8 +16,8 @@
     "fetched": 156
    },
    "Mercari": {
-    "fetched": 2139,
-    "new": 1106,
+    "fetched": 2143,
+    "new": 1109,
     "dates_improved": 0,
     "status": "ok"
    }
@@ -84,6 +84,38 @@
   }
  ],
  "sales": [
+  {
+   "id": "m41662531085",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with survey postcard (3× the typical ¥67,000) — check photos for an unlisted survey postcard",
+   "stamp": "00",
+   "title": "C*n様 【特価】ポケットモンスター 緑 初期ロット バーコード大 刻印00 ハ",
+   "price": 358000,
+   "bids": 0,
+   "closed_at": "2026-12-30T19:40",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m41662531085",
+   "source": "Mercari"
+  },
+  {
+   "id": "m12451031179",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "【美品】ポケットモンスター 赤 刻印22 ゲームボーイ",
+   "price": 47980,
+   "bids": 0,
+   "closed_at": "2026-12-30T17:39",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m12451031179",
+   "source": "Mercari"
+  },
   {
    "id": "m57349468118",
    "title_key": "pokemon-red",
@@ -210,22 +242,6 @@
    "closed_at": "2026-12-28T16:17",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m69267579615",
-   "source": "Mercari"
-  },
-  {
-   "id": "m12451031179",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "unknown",
-   "status": "review",
-   "review_reason": "box not mentioned · barcode size not stated",
-   "stamp": "22",
-   "title": "【美品】ポケットモンスター 赤 刻印22 ゲームボーイ",
-   "price": 47980,
-   "bids": 0,
-   "closed_at": "2026-12-28T11:03",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m12451031179",
    "source": "Mercari"
   },
   {
