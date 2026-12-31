@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T15:23",
+ "generated_at": "2027-01-01T04:57",
  "timezone": "Asia/Tokyo",
  "fx": {
-  "CAD": 112.547,
-  "USD": 162.528,
-  "note": "ECB rate 2026-12-30"
+  "CAD": 112.652,
+  "USD": 162.599,
+  "note": "ECB rate 2026-12-31"
  },
  "last_run": {
-  "at": "2026-12-31T15:21",
+  "at": "2027-01-01T04:54",
   "sources": {
    "Yahoo Auction": {
     "fetched": 270
@@ -16,8 +16,8 @@
     "fetched": 155
    },
    "Mercari": {
-    "fetched": 2148,
-    "new": 1112,
+    "fetched": 2149,
+    "new": 1109,
     "dates_improved": 0,
     "status": "ok"
    }
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "m14772155682",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "00",
+   "title": "ゲームボーイ ポケモン 緑 刻印00 箱 説明書 マップ チラシ ケース付き",
+   "price": 13000,
+   "bids": 0,
+   "closed_at": "2026-12-31T22:48",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m14772155682",
+   "source": "Mercari"
+  },
+  {
+   "id": "m87541730503",
+   "title_key": "pokemon-green",
+   "variant_key": "with-postcard",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": "00",
+   "title": "ま*ん様 【初期ロット・ハガキ付】ポケットモンスター 緑 大バーコード 刻印00",
+   "price": 270100,
+   "bids": 0,
+   "closed_at": "2026-12-31T18:38",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m87541730503",
+   "source": "Mercari"
+  },
+  {
    "id": "m20420965111",
    "title_key": "pokemon-green",
    "variant_key": "no-postcard",
@@ -114,22 +146,6 @@
    "closed_at": "2026-12-31T14:57",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m82012139539",
-   "source": "Mercari"
-  },
-  {
-   "id": "m14772155682",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "barcode size not stated",
-   "stamp": "00",
-   "title": "ゲームボーイ ポケモン 緑 刻印00 箱 説明書 マップ チラシ ケース付き",
-   "price": 13000,
-   "bids": 0,
-   "closed_at": "2026-12-31T13:31",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m14772155682",
    "source": "Mercari"
   },
   {
@@ -226,22 +242,6 @@
    "closed_at": "2026-12-29T14:19",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m20941013605",
-   "source": "Mercari"
-  },
-  {
-   "id": "m87541730503",
-   "title_key": "pokemon-green",
-   "variant_key": "with-postcard",
-   "condition": "cib",
-   "status": "charted",
-   "review_reason": "",
-   "stamp": "00",
-   "title": "ま*ん様 【初期ロット・ハガキ付】ポケットモンスター 緑 大バーコード 刻印00",
-   "price": 270100,
-   "bids": 0,
-   "closed_at": "2026-12-29T12:54",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m87541730503",
    "source": "Mercari"
   },
   {
