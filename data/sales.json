@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:34",
+ "generated_at": "2026-12-31T15:23",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.547,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-30"
  },
  "last_run": {
-  "at": "2026-12-31T04:32",
+  "at": "2026-12-31T15:21",
   "sources": {
    "Yahoo Auction": {
     "fetched": 270
    },
    "Yahoo Flea": {
-    "fetched": 156
+    "fetched": 155
    },
    "Mercari": {
-    "fetched": 2143,
-    "new": 1109,
+    "fetched": 2148,
+    "new": 1112,
     "dates_improved": 0,
     "status": "ok"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 121
  },
  "titles": [
   {
@@ -84,6 +84,70 @@
   }
  ],
  "sales": [
+  {
+   "id": "m20420965111",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "00",
+   "title": "初期ロット刻印00 純正ケース付 ポケットモンスター緑 グリーン 初代 初期版",
+   "price": 2400,
+   "bids": 0,
+   "closed_at": "2026-12-31T15:18",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m20420965111",
+   "source": "Mercari"
+  },
+  {
+   "id": "m82012139539",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "5000-pt misprint not stated",
+   "stamp": null,
+   "title": "【初期版・バーコードなし】スーパーマリオブラザーズ ファミコン 箱説付",
+   "price": 4500,
+   "bids": 0,
+   "closed_at": "2026-12-31T14:57",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m82012139539",
+   "source": "Mercari"
+  },
+  {
+   "id": "m14772155682",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": "00",
+   "title": "ゲームボーイ ポケモン 緑 刻印00 箱 説明書 マップ チラシ ケース付き",
+   "price": 13000,
+   "bids": 0,
+   "closed_at": "2026-12-31T13:31",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m14772155682",
+   "source": "Mercari"
+  },
+  {
+   "id": "m89705126685",
+   "title_key": "smb-nobarcode",
+   "variant_key": "no-errata",
+   "condition": "cib",
+   "status": "charted",
+   "review_reason": "",
+   "stamp": null,
+   "title": "スーパーマリオブラザーズ バーコードなし 説明書誤植 花火5000点 ファミコン",
+   "price": 40000,
+   "bids": 0,
+   "closed_at": "2026-12-31T12:36",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m89705126685",
+   "source": "Mercari"
+  },
   {
    "id": "m41662531085",
    "title_key": "pokemon-green",
