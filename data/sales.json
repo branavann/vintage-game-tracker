@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:56",
+ "generated_at": "2027-01-02T04:54",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.652,
@@ -7,22 +7,22 @@
   "note": "ECB rate 2026-12-31"
  },
  "last_run": {
-  "at": "2027-01-01T15:54",
+  "at": "2027-01-02T04:51",
   "sources": {
    "Yahoo Auction": {
-    "fetched": 268
+    "fetched": 263
    },
    "Yahoo Flea": {
     "fetched": 157
    },
    "Mercari": {
-    "fetched": 2156,
-    "new": 1113,
+    "fetched": 1639,
+    "new": 628,
     "dates_improved": 0,
-    "status": "ok"
+    "status": "dom-fallback"
    }
   },
-  "yahoo_new": 122
+  "yahoo_new": 119
  },
  "titles": [
   {
@@ -84,6 +84,38 @@
   }
  ],
  "sales": [
+  {
+   "id": "m50244599033",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "【美品】ポケモン赤 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
+   "price": 22999,
+   "bids": 0,
+   "closed_at": "2027-01-01T19:32",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m50244599033",
+   "source": "Mercari"
+  },
+  {
+   "id": "m41662531085",
+   "title_key": "pokemon-green",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "priced like a copy with survey postcard (3× the typical ¥67,000) — check photos for an unlisted survey postcard",
+   "stamp": "00",
+   "title": "C*n様 【特価】ポケットモンスター 緑 初期ロット バーコード大 刻印00 ハ",
+   "price": 358000,
+   "bids": 0,
+   "closed_at": "2027-01-01T18:36",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m41662531085",
+   "source": "Mercari"
+  },
   {
    "id": "m81326949485",
    "title_key": "smb-nobarcode",
@@ -210,22 +242,6 @@
    "closed_at": "2026-12-31T12:36",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m89705126685",
-   "source": "Mercari"
-  },
-  {
-   "id": "m41662531085",
-   "title_key": "pokemon-green",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "priced like a copy with survey postcard (3× the typical ¥67,000) — check photos for an unlisted survey postcard",
-   "stamp": "00",
-   "title": "C*n様 【特価】ポケットモンスター 緑 初期ロット バーコード大 刻印00 ハ",
-   "price": 358000,
-   "bids": 0,
-   "closed_at": "2026-12-30T19:40",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m41662531085",
    "source": "Mercari"
   },
   {
