@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:15",
+ "generated_at": "2027-01-02T22:48",
  "timezone": "Asia/Tokyo",
  "fx": {
   "CAD": 112.652,
@@ -7,7 +7,7 @@
   "note": "ECB rate 2026-12-31"
  },
  "last_run": {
-  "at": "2027-01-02T15:13",
+  "at": "2027-01-02T22:45",
   "sources": {
    "Yahoo Auction": {
     "fetched": 263
@@ -16,8 +16,8 @@
     "fetched": 157
    },
    "Mercari": {
-    "fetched": 2004,
-    "new": 996,
+    "fetched": 1373,
+    "new": 612,
     "dates_improved": 0,
     "status": "dom-fallback"
    }
@@ -85,6 +85,38 @@
  ],
  "sales": [
   {
+   "id": "m23053559614",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "unknown",
+   "status": "review",
+   "review_reason": "box not mentioned · barcode size not stated",
+   "stamp": "22",
+   "title": "ポケットモンスター 赤 初期ロット刻印22",
+   "price": 2500,
+   "bids": 0,
+   "closed_at": "2027-01-02T22:24",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m23053559614",
+   "source": "Mercari"
+  },
+  {
+   "id": "m50244599033",
+   "title_key": "pokemon-red",
+   "variant_key": "no-postcard",
+   "condition": "cib",
+   "status": "review",
+   "review_reason": "barcode size not stated",
+   "stamp": null,
+   "title": "【美品】ポケモン赤 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
+   "price": 22999,
+   "bids": 0,
+   "closed_at": "2027-01-02T20:23",
+   "date_basis": "mercari_updated",
+   "url": "https://jp.mercari.com/item/m50244599033",
+   "source": "Mercari"
+  },
+  {
    "id": "m56302477889",
    "title_key": "pokemon-red",
    "variant_key": "no-postcard",
@@ -130,22 +162,6 @@
    "closed_at": "2027-01-02T11:01",
    "date_basis": "mercari_updated",
    "url": "https://jp.mercari.com/item/m64946517324",
-   "source": "Mercari"
-  },
-  {
-   "id": "m50244599033",
-   "title_key": "pokemon-red",
-   "variant_key": "no-postcard",
-   "condition": "cib",
-   "status": "review",
-   "review_reason": "barcode size not stated",
-   "stamp": null,
-   "title": "【美品】ポケモン赤 22A刻印 箱説マップ付 ゲームボーイ ポケットモンスター",
-   "price": 22999,
-   "bids": 0,
-   "closed_at": "2027-01-01T19:32",
-   "date_basis": "mercari_updated",
-   "url": "https://jp.mercari.com/item/m50244599033",
    "source": "Mercari"
   },
   {
